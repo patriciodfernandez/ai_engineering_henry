@@ -112,7 +112,7 @@ make run-ai
 El brief se guardará en `01_class/ai_engineering/briefs/software_vs_ai_engineering.md`.
 
 Con contexto personalizado:
-```bash
+```bashj
 make run-ai-context CONTEXT="Startup de fintech B2B"
 ```
 
